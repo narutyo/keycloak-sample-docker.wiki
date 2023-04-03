@@ -1,1 +1,2 @@
-Welcome to the keycloak-sample-docker wiki!
+GEMBA Note/eYACHOでKeycloakを使った外部サービス認証をテストするための環境を構築することができます。
+docker-composeが動作する環境が構築済であることを前提に手順を記載させていただきます。
