@@ -1,4 +1,4 @@
-# クライアントの登録
+## クライアントの登録
 | 操作 | 画面イメージ |
 | --- | --- |
 | http://localhost:1085 にアクセスし、「Administration Console」をクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229663830-272bacd3-4e86-4172-85b2-51533f9f8a28.png) |
@@ -8,4 +8,4 @@
 | 「Client ID」に任意のクライアント識別子を入力して「Next」ボタンをクリックします。<br />`※eYACHO/GEMBA Noteの外部サービス認証設定で使用します。`| ![image](https://user-images.githubusercontent.com/75872607/229677763-e6160184-1e87-4843-bcac-2deb511a4ea3.png) |
 | 「Save」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229678086-6d3420d5-c86a-4eca-a9de-b688659eaf60.png) |
 
-# ユーザーの登録
+## ユーザーの登録
