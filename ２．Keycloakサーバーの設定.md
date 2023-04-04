@@ -22,5 +22,7 @@
 | 「Username」に任意のユーザー名を入力して「Create」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229683497-32f81003-eabb-450f-a37c-f9ab0f82607e.png) |
 | 「Credential」タブを開きます。| ![image](https://user-images.githubusercontent.com/75872607/229683651-07a6d1e2-02c2-4d84-b99f-3b0003e7a88b.png) |
 | 「Set password」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229683850-2ee01f43-3d21-4c60-95b8-ec70f17dfadd.png) |
+| 「Password」「Password confirmation」に任意のパスワードを入力し、「Temporary」をOffにして「Save」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229684195-73384249-1245-449d-b49d-5dc901b79dde.png) |
+| 「Set password」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229684970-e0336886-b408-4d9e-8d67-f648997cae00.png) |
 
 
