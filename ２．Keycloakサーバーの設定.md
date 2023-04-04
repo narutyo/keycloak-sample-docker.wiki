@@ -18,3 +18,9 @@
 | 操作 | 画面イメージ |
 | --- | --- |
 | 左メニューの「Users」を開きます。 | ![image](https://user-images.githubusercontent.com/75872607/229682524-176334d7-bf5b-4009-86a2-481fc002007a.png) |
+| 「Add user」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229683313-89c174a4-85dc-41eb-9125-e470d1db1ef5.png) |
+| 「Username」に任意のユーザー名を入力して「Create」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229683497-32f81003-eabb-450f-a37c-f9ab0f82607e.png) |
+| 「Credential」タブを開きます。| ![image](https://user-images.githubusercontent.com/75872607/229683651-07a6d1e2-02c2-4d84-b99f-3b0003e7a88b.png) |
+| 「Set password」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/229683850-2ee01f43-3d21-4c60-95b8-ec70f17dfadd.png) |
+
+
