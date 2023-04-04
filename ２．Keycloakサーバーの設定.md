@@ -17,4 +17,4 @@
 ## ユーザーの登録
 | 操作 | 画面イメージ |
 | --- | --- |
-| 左メニューの「Users」を開きます。 | ![image](https://user-images.githubusercontent.com/75872607/229682370-66de271a-ab78-4c40-8552-b1da6f8c3f42.png) |
+| 左メニューの「Users」を開きます。 | ![image](https://user-images.githubusercontent.com/75872607/229682524-176334d7-bf5b-4009-86a2-481fc002007a.png) |
