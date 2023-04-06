@@ -1,5 +1,5 @@
 ## 設定する値について
-docker-composeで起動した環境の設定値は以下の通りです。
+docker-composeで起動したKeycloakサーバーに認証する際にeYACHO/GEMBA Noteに設定する値は以下の通りです。
 | パラメータ名 | 設定値 |
 | --- | --- |
 | サービス名 | 任意の文字列 |
@@ -10,3 +10,14 @@ docker-composeで起動した環境の設定値は以下の通りです。
 | クライアント識別子 | 「２．Keycloakサーバーの設定」で設定したクライアント識別子 |
 | リダイレクトURI | http://localhost:1080 |
 | スコープ | ※入力不要 |
+
+## UWPアプリケーションからlocalhostに接続を許可するための設定
+eYACHO/GEMBA Noteからdocker-compose環境にアクセスするための設定です。<br />
+使用したいアプリに対応するコマンドをコマンドプロンプトで実行してください。
+
+| アプリ | 実行するコマンド |
+| --- | --- |
+| eYACHO for Business 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.GEMBANoteforBusiness6_dprdgbsyk6pq |
+| eYACHO Viewer 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.eYACHOViewer6_dprdgbsyk6pqc |
+| GEMBA Note for Business 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.eYACHOforBusiness6_dprdgbsyk6pqc |
+| GEMBA Note Viewer 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.GEMBANoteViewer6_dprdgbsyk6pqc |
