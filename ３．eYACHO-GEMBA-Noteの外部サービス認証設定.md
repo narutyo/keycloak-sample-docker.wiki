@@ -2,7 +2,8 @@
 docker-composeで起動したKeycloakサーバーに認証する際にeYACHO/GEMBA Noteに設定する値は以下の通りです。
 | パラメータ名 | 設定値 |
 | --- | --- |
-| サービス名 | 任意の文字列 |
+| サービス名 | 任意の名称（文字列） |
+| サービスキー | ※変更不可（そのままにしておいてください） |
 | 認可エンドポイント | http://localhost:1085/auth/realms/master/protocol/openid-connect/auth |
 | トークンエンドポイント | http://localhost:1085/auth/realms/master/protocol/openid-connect/token |
 | 失効エンドポイント | http://localhost:1085/auth/realms/master/protocol/openid-connect/logout |
