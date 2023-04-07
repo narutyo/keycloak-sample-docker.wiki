@@ -4,9 +4,9 @@ docker-composeで起動したKeycloakサーバーに認証する際にeYACHO/GEM
 | --- | --- |
 | サービス名 | 任意の名称（文字列） |
 | サービスキー | ※変更不可（そのままにしておいてください） |
-| 認可エンドポイント | http://localhost:1085/auth/realms/master/protocol/openid-connect/auth |
-| トークンエンドポイント | http://localhost:1085/auth/realms/master/protocol/openid-connect/token |
-| 失効エンドポイント | http://localhost:1085/auth/realms/master/protocol/openid-connect/logout |
+| 認可エンドポイント | http://localhost:1085/realms/master/protocol/openid-connect/auth |
+| トークンエンドポイント | http://localhost:1085/realms/master/protocol/openid-connect/token |
+| 失効エンドポイント | http://localhost:1085/realms/master/protocol/openid-connect/logout |
 | ユーザ情報エンドポイント | ※入力不要 |
 | クライアント識別子 | 「２．Keycloakサーバーの設定」で設定したクライアント識別子 |
 | リダイレクトURI | http://localhost:1080 |
@@ -22,3 +22,12 @@ eYACHO/GEMBA Noteからdocker-compose環境にアクセスするための設定�
 | eYACHO Viewer 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.eYACHOViewer6_dprdgbsyk6pqc |
 | GEMBA Note for Business 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.eYACHOforBusiness6_dprdgbsyk6pqc |
 | GEMBA Note Viewer 6 | CheckNetIsolation.exe LoopbackExempt -a -n=MetaMoJiCorporation.GEMBANoteViewer6_dprdgbsyk6pqc |
+
+## eYACHO/GEMBA Noteへ認証情報の登録
+docker-composeで起動したKeycloakサーバーに認証する際にeYACHO/GEMBA Noteに設定する値は以下の通りです。
+| 操作 | 画面イメージ |
+| --- | --- |
+| 「三」＞「外部サービス認証設定の管理」を開きます。 | ![image](https://user-images.githubusercontent.com/75872607/230518806-e78222d4-4977-4672-a72d-ef891bf70d6b.png) |
+| 「認証設定を追加」をクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/230534918-191156e4-22c5-4bd8-b304-c7581b749a80.png) |
+| 各設定項目（参照：本ページ／設定する値について）を入力し、「認証」ボタンをクリックします。 | ![image](https://user-images.githubusercontent.com/75872607/230535138-33404851-c17a-49c6-b731-414fbd41f082.png) |
+
